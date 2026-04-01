@@ -1,6 +1,3 @@
-🇬🇧 English version (GitHub README)
-Overview
-
 This project is a 2D bullet-hell shooting game inspired by the Touhou-style danmaku genre.
 It implements core gameplay mechanics such as player movement, shooting patterns, and boss behavior.
 
